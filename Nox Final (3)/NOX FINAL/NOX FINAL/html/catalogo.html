@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - NOX</title>
+    <link rel="stylesheet" href="../css/css.css">
+</head>
+<body>
+    
+    <p class="aviso-demo">Projeto acadêmico · Compra simulada · Download de amostra PDF</p>
+
+    
+    <header class="cabecalho">
+        <a href="index.html" class="marca" title="Voltar ao início">
+            <img src="../imagens/nox-simbolo.svg" alt="Ícone NOX" class="logo-icone">
+            <span class="nome-marca">NOX · BOOKSTORE</span>
+        </a>
+        <nav class="menu-links" aria-label="Menu principal">
+            <a href="index.html">INÍCIO</a>
+            <a href="catalogo.html">CATÁLOGO</a>
+            <a href="catalogo.html?genero=promocao" class="destaque">PROMOÇÕES</a>
+            <a href="sacola.html">SACOLA (<span id="contador-sacola">0</span>)</a>
+        </nav>
+    </header>
+
+    <h3 class="sobretitulo">BIBLIOTECA DIGITAL</h3>
+    <h1>Todas as histórias</h1>
+    <h4>Encontre sua próxima leitura entre diferentes mundos e perspectivas.</h4>
+
+    <div class="abas" id="abas"></div>
+
+    <div class="topo-catalogo">
+        <p>Ordenar:
+            <select id="ordem" onchange="mostrarLivros()">
+                <option value="destaque">Em destaque</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+                <option value="az">A–Z</option>
+            </select>
+        </p>
+    </div>
+    <div class="vitrine" id="vitrine"></div>
+
+    <footer class="rodape">
+        
+        <div class="rodape-conteudo">
+            <section>
+                <h2>Sobre a NOX</h2>
+                <p>NOX significa “noite”. Uma loja de ebooks para descobrir histórias de romance, fantasia, suspense, clássicos e mangás.</p>
+            </section>
+            <section>
+                <h2>Contato e atendimento</h2>
+                <p>contato@nox.example</p>
+                <p>Segunda a sexta, das 9h às 18h.</p>
+                <p>Informações ilustrativas, sem atendimento real.</p>
+            </section>
+            <section>
+                <h2>Endereço demonstrativo</h2>
+                <p>Rua Exemplo, 123<br>Cidade Fictícia — Brasil</p>
+                <p>Dados fictícios usados neste projeto acadêmico.</p>
+            </section>
+        </div>
+        <p class="rodape-final">© 2026 NOX · BOOKSTORE · Projeto acadêmico</p>
+    </footer>
+
+    <script src="../js/dados.js"></script>
+    <script src="../js/logica.js"></script>
+</body>
+</html>
